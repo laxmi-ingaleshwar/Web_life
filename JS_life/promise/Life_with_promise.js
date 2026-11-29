@@ -33,6 +33,14 @@
 //~ await should use with async.
 //~ To handle success and failure state we use try and catch().
 
+// let myPromise =new Promise((resolve,reject)=>{
+//     console.log("I am inside a execution function");
+    
+//         resolve("data is received")
+//     reject("Data is not  received")
+// })
+// console.log(myPromise);
+
 // async function handlingMyownPromise() {
 //     try{
 //     let result = await myPromise
