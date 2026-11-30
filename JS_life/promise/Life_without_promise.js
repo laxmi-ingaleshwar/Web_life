@@ -78,10 +78,12 @@ function takeAway() {
 
 //! modern way to handle callback hell problem by promise
 
-async function handlingData() {
-    await orderfood()
-    await preparefood()
-    await takeAway()
-    console.log('enjoy your food');  
-}
-handlingData()
+// async function handlingData() {
+//     await orderfood()
+//     await preparefood()
+//     await takeAway()
+//     console.log('enjoy your food');  
+// }
+// handlingData()
+
+

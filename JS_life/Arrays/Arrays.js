@@ -149,8 +149,8 @@
 // console.log(arr.indexOf(70)); //? -1
 
 //~ 11. lastindexof()
-// let arr =[10,20,30,40,50,60]
-// console.log(arr.lastIndexOf(60)); //? 5
+// let arr =[10,60,30,40,50,60,90,60]
+// console.log(arr.lastIndexOf(60)); //? 7
 // console.log(arr.lastIndexOf(90)); //? -1
 
 
