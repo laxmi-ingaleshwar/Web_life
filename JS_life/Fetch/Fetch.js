@@ -39,7 +39,7 @@
 
 
 //~1. handling fetch by .then() and catch()
-//~ 1. Using Promise (.then() and .catch())
+//~ Using Promise (.then() and .catch())
 
 //& Important points:
 // 1. Fetch is an inbuilt method used to communicate with APIs.
@@ -66,7 +66,7 @@
 
 
 //~2. handling fetch by async and await.
-//~ 2. Using Async and Await (try...catch)
+//~ Using Async and Await (try...catch)
 
 //& async: It is a keyword used before a function to make it an asynchronous function.
 
@@ -98,3 +98,10 @@
 //     }
 // }
 // handlingData()
+
+
+
+
+//! Promise: We use .then() to handle the result step by step and .catch() to handle errors.
+
+//! Async/Await: We use await to wait for the result and try...catch to handle errors.
