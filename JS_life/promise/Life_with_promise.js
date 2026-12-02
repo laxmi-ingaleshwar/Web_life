@@ -2,7 +2,7 @@
 // let myPromise =new Promise((resolve,reject)=>{
 //     console.log("I am inside a execution function");
     
-//     // resolve("data is received")
+//     resolve("data is received")
 //     reject("Data is not received")
 // })
 // console.log(myPromise);
