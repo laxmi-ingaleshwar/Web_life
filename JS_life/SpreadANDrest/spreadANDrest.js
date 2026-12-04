@@ -118,3 +118,37 @@
 //? ]
 
 
+//! rest
+// function addition(name,L_name,...marks) {
+//     console.log(name);
+//     console.log(L_name);
+//     console.log(marks);
+// }
+// let marks = [20, 30, 40, 50, 60]
+
+// addition('somu','INg',40,50,60)
+
+//? somu
+//? INg
+//? [ 40, 50, 60 ]
+
+//! rest & destructuring
+// let array = [1,2,3,3,4,5885,8948,90]
+// let [num1,num2,...others] = array
+// console.log(...others); 
+//? 3 3 4 5885 8948 90  (first 2 values are destructuring by the name of num1,num2)
+//? (after using the rest (...others), we cannot destructuring the values.)
+
+
+//~ object is not work with ...rest 
+// let obj = {
+//     name : 'laxmi',
+//     age : 21,
+//     gender :'female',
+//     flag: true,
+
+// }
+// let {name,age,...other} = obj
+// console.log(other);
+
+//? { gender: 'female', flag: true }
