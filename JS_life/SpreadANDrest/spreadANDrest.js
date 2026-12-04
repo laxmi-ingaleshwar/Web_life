@@ -2,7 +2,7 @@
 //& Spread--> Unpacking the values.
 //& Rest--> Packing the values.
 
-//& [...] always use 3dots
+//& [...] always use 3dots--> Used with array, object, function.
 
 // let originalarray = ['somu','raja','dev']
 
@@ -42,6 +42,79 @@
 //~ coppied array doesn't modified the original array.
 
 
+//~ spread Operator
+// let a = [1,2,3,4,5]
+// console.log(...a); //? 1 2 3 4 5
 
+
+//~ combine multiple arrays.
+// let arr1 = ['raja', 'rani']
+// let arr2 = ['ramu', 'somu']
+// let NewMergeArray = [...arr1,...arr2]
+// console.log(NewMergeArray); //? [ 'raja', 'rani', 'ramu', 'somu' ]
+
+
+//~ Updaing Array
+// let arr1 = ['rani', 'raja']
+// let updArray = [...arr1,'flag','police']
+// console.log(updArray); //? [ 'rani', 'raja', 'flag', 'police' ]
+
+
+//~ Min and Max
+// let array = [1,2,3,4,5,6]
+// console.log(Math.min(...array)); //? 1
+
+// console.log(Math.max(...array)); //? 6
+
+
+//~ Using Spread with Object..
+// let Info1 = {
+//     name : 'somu',
+//     age : 21,
+// }
+// let obj = {...Info1}
+// console.log(obj);
+//? { name: 'somu', age: 21 }
+
+
+// let Info1 = {
+//     name : 'somu',
+//     age : 21,
+// }
+// let Info2 = {
+//     name : 'rani',
+//     age : 20,
+// }
+
+// let newObj = {...Info1,...Info2}
+// console.log(newObj);
+
+//? { name: 'rani', age: 20 } (In both object the keys are same, In object key must be unique.. 
+//?  so, it will overidden the first object values with 2nd object. )
+
+
+//~ spread with function
+
+// function addition (a,b,c,d,e){
+//     let result = a+b+c+d+e
+//     console.log(result);
+// }
+// let marks = [20,30,40,50,60]
+
+// addition(marks[0],marks[1],marks[2],marks[3],marks[4],) //? 200
+
+// addition(...marks) //? 200 (using spread)
+
+//~ spread with string
+
+// let str = 'javascript'
+// console.log(...str); //? j a v a s c r i p t
+// console.log([...str]);
+
+//? [
+//?   'j', 'a', 'v', 'a',
+//?   's', 'c', 'r', 'i',
+//?   'p', 't'
+//? ]
 
 

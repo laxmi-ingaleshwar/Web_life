@@ -144,9 +144,9 @@
 //& OR(||) => either has to be true
 // let data = true || false    //? true
 // let data = true || 'somu'   //? true 
-// let data = false ||'somu'  //? somu
+// let data = false ||'somu'   //? somu
 // let data = 'rani' ||'raju'  //? rani
-// let data = 'rani' || false   //? rani
+// let data = 'rani' || false  //? rani
 // console.log(data);
 
 
