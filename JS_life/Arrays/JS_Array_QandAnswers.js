@@ -100,3 +100,139 @@
 //?  The original cart remains unchanged.
 
 
+// ============================================================
+//& PART 2: STUDENT MARKS
+// ============================================================
+
+//& Given array:
+
+// const students = [
+//     { name: "Aditi", marks: 85 },
+//     { name: "Rahul", marks: 35 },
+//     { name: "Sneha", marks: 92 },
+//     { name: "Priya", marks: 78 },
+//     { name: "Kiran", marks: 65 }
+// ];
+
+
+//& Q6. Filter students who passed (marks greater than or equal to 35).
+
+// Answer:
+
+// let passed = students.filter((student) => {
+//     return student.marks >= 35;
+// });
+
+// console.log(passed);
+
+//? Output:
+
+//? [
+//?     { name: "Aditi", marks: 85 },
+//?     { name: "Rahul", marks: 35 },
+//?     { name: "Sneha", marks: 92 },
+//?     { name: "Priya", marks: 78 },
+//?     { name: "Kiran", marks: 65 }
+//? ]
+
+
+//& Q7. Find the student who scored the highest marks.
+
+// Answer:
+
+// let topper = students.reduce((max, curr) => {
+//     return curr.marks > max.marks ? curr : max;
+// });
+
+// console.log(topper);
+
+//? Output:
+//? { name: "Sneha", marks: 92 }
+
+
+//& Q8. Calculate the average marks.
+
+// Answer:
+
+// let total = students.reduce((acc, curr) => {
+//     return acc + curr.marks;
+// }, 0);
+
+// let average = total / students.length;
+
+// console.log(average);
+
+//? Output:
+//? 71
+
+
+//& Q9. Create a new array containing only student names.
+
+// Answer:
+
+// let names = students.map((student) => {
+//     return student.name;
+// });
+
+// console.log(names);
+
+//? Output:
+//? ["Aditi", "Rahul", "Sneha", "Priya", "Kiran"]
+
+
+//& Q10. Sort students based on marks in descending order without modifying the original array.
+
+// Answer:
+
+// let sortedStudents = [...students].sort((a, b) => {
+//     return b.marks - a.marks;
+// });
+
+// console.log(sortedStudents);
+
+//? Output:
+
+//? [
+//?     { name: "Sneha", marks: 92 },
+//?     { name: "Aditi", marks: 85 },
+//?     { name: "Priya", marks: 78 },
+//?     { name: "Kiran", marks: 65 },
+//?     { name: "Rahul", marks: 35 }
+//? ]
+
+
+// ============================================================
+//& IMPORTANT ARRAY METHODS
+// ============================================================
+
+//~ 1. map()
+//    Creates a new array by transforming each element.
+
+//~ 2. filter()
+//    Returns a new array containing elements that match a condition.
+
+//~ 3. find()
+//    Returns the first element that matches a condition.
+
+//~ 4. reduce()
+//    Reduces an array into a single accumulated result.
+
+//~ 5. sort()
+//    Sorts the elements of an array.
+
+//~ 6. Spread operator (...)
+//    Expands array elements or object properties. It can be used to
+//    make a shallow copy, as in [...students].
+
+
+// ============================================================
+//& PRACTICE QUESTIONS
+// ============================================================
+
+// 1. Find students who scored above 75.
+// 2. Find the student who scored the lowest marks.
+// 3. Calculate the total marks of students who passed.
+// 4. Find products whose quantity is greater than 1.
+// 5. Calculate the total price of each product using map().
+
+// End of notes.
